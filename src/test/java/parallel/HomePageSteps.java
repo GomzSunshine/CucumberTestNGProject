@@ -3,7 +3,7 @@ package parallel;
 import java.util.List;
 import java.util.Map;
 
-import org.junit.Assert;
+import org.testng.Assert;
 
 import com.qa.factory.DriverFactory;
 import com.qa.pages.HomePage;

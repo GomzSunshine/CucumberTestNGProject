@@ -1,4 +1,4 @@
-C:\Users\HOME\eclipse-workspace\CucumberPOMProject\src\test\java\appHooks\ApplicationHooks.java
-C:\Users\HOME\eclipse-workspace\CucumberPOMProject\src\test\java\stepdefinitions\LoginPageSteps.java
-C:\Users\HOME\eclipse-workspace\CucumberPOMProject\src\test\java\stepdefinitions\HomePageSteps.java
-C:\Users\HOME\eclipse-workspace\CucumberPOMProject\src\test\java\testRunners\MyTestRunner.java
+C:\Users\HOME\eclipse-workspace\CucumberPOMProjectTestNG\src\test\java\parallel\HomePageSteps.java
+C:\Users\HOME\eclipse-workspace\CucumberPOMProjectTestNG\src\test\java\parallel\ApplicationHooks.java
+C:\Users\HOME\eclipse-workspace\CucumberPOMProjectTestNG\src\test\java\parallel\ParallelRun.java
+C:\Users\HOME\eclipse-workspace\CucumberPOMProjectTestNG\src\test\java\parallel\LoginPageSteps.java

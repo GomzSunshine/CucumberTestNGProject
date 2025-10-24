@@ -9,9 +9,22 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="7">Surefire suite</th></tr>
-<tr><td><a href="#t0">Surefire test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">38,207</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Surefire test</a></td><td class="num">1</td><td class="num">0</td><td class="num attn">3</td><td class="num">26,056</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4" class="invisible"/></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="3">parallel.ParallelRun</td><td><a href="#m0">runScenario</a></td><td rowspan="3">1761298742170</td><td rowspan="3">16581</td></tr><tr class="failedeven"><td><a href="#m1">runScenario</a></td></tr><tr class="failedeven"><td><a href="#m2">runScenario</a></td></tr><tr><th colspan="4">Surefire test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">parallel.ParallelRun</td><td><a href="#m3">runScenario</a></td><td rowspan="1">1761298742171</td><td rowspan="1">16674</td></tr></tbody>
 </table>
-<h2>Surefire test</h2></body>
+<h2>Surefire test</h2><h3 id="m0">parallel.ParallelRun#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Home Page title&quot;</td><td>&quot;Optional[Home Page Feature]&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at parallel.LoginPageSteps.page_title_should_be(LoginPageSteps.java:34)
+	at ✽.page title should be &quot;My Home | opentaps CRM&quot;(file:///C:/Users/HOME/eclipse-workspace/CucumberPOMProjectTestNG/src/test/resources/parallel/HomePage.feature:12)
+... Removed 4 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">parallel.ParallelRun#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Login with correct credentials&quot;</td><td>&quot;Optional[Login Page feature]&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at parallel.LoginPageSteps.page_title_should_be(LoginPageSteps.java:34)
+	at ✽.page title should be &quot;My Home | opentaps CRM&quot;(file:///C:/Users/HOME/eclipse-workspace/CucumberPOMProjectTestNG/src/test/resources/parallel/LoginPage.feature:15)
+... Removed 4 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">parallel.ParallelRun#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Homee Page Menu Validation&quot;</td><td>&quot;Optional[Home Page Feature]&quot;</td></tr><tr><th colspan="2">Exception</th></tr><tr><td colspan="2"><div class="stacktrace">java.lang.AssertionError: expected [true] but found [false]
+	at parallel.HomePageSteps.top_menu_section_count_should_be(HomePageSteps.java:52)
+	at ✽.top menu section count should be 15(file:///C:/Users/HOME/eclipse-workspace/CucumberPOMProjectTestNG/src/test/resources/parallel/HomePage.feature:33)
+... Removed 4 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">parallel.ParallelRun#runScenario</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th></tr><tr class="param stripe"><td>&quot;Login Page title&quot;</td><td>&quot;Optional[Login Page feature]&quot;</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+</body>
 </html>
